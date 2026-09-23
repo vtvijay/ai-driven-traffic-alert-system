@@ -1,0 +1,47 @@
+# ==========================================
+# Python environments
+# ==========================================
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# ==========================================
+# CatBoost generated files
+# ==========================================
+catboost_info/
+
+# ==========================================
+# Large/generated ML datasets
+# ==========================================
+ml-service/data/processed/
+ml-service/data/model_samples/
+ml-service/data/sequences/
+
+# ==========================================
+# OSRM generated routing data
+# ==========================================
+osrm-data/
+
+# ==========================================
+# Large machine-learning model files
+# ==========================================
+*.pkl
+*.joblib
+*.keras
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment / secrets
+.env
+*.env
+.env.*
+
+# Local ML datasets
+ml-service/data/
